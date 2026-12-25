@@ -1,0 +1,14 @@
+{
+  "model": "ByteDance/Ouro-1.4B",
+  "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+  "dataset": "Salesforce/wikitext",
+  "data_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "subset": "wikitext-2-raw-v1",
+  "split": "validation",
+  "seed": 42,
+  "context_tokens": 128,
+  "steps": 4,
+  "samples": 20,
+  "target_ppl": 4.491675479086854,
+  "top1_correct": 14
+}

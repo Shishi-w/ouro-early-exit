@@ -1,0 +1,102 @@
+{
+  "threshold": 0.25,
+  "confidence_threshold": 0.394,
+  "strategies": {
+    "gate": {
+      "mean_nll": 2.0535985464228723,
+      "ppl": 7.7959046147893725,
+      "mean_depth": 2.916,
+      "counts": [
+        4,
+        90,
+        350,
+        56
+      ]
+    },
+    "confidence_online": {
+      "mean_nll": 2.120029651874793,
+      "ppl": 8.331384525195904,
+      "mean_depth": 2.666,
+      "counts": [
+        121,
+        123,
+        58,
+        198
+      ]
+    },
+    "confidence_quota_offline": {
+      "mean_nll": 2.0747602715542306,
+      "ppl": 7.962637359532761,
+      "mean_depth": 2.916,
+      "counts": [
+        4,
+        90,
+        350,
+        56
+      ]
+    },
+    "oracle_offline": {
+      "mean_nll": 1.9286096405655844,
+      "ppl": 6.879938001987229,
+      "mean_depth": 2.916,
+      "counts": [
+        4,
+        90,
+        350,
+        56
+      ]
+    }
+  },
+  "random_expected_nll": 2.197674625416868,
+  "random_expected_nll_as_ppl": 9.004051344307323,
+  "random_nll_interval": [
+    2.1584864165010362,
+    2.2368092486598847
+  ],
+  "random_draws_as_good_as_gate": 0,
+  "draws": 10000,
+  "seed": 42,
+  "third_round_exit_signal_spearman": 0.15365978061192495,
+  "ascending_continuation_quintiles": [
+    {
+      "n": 82,
+      "signal_range": [
+        0.3662109375,
+        0.458984375
+      ],
+      "mean_gain": 0.002286161171136106
+    },
+    {
+      "n": 81,
+      "signal_range": [
+        0.458984375,
+        0.518798828125
+      ],
+      "mean_gain": -0.048997072960008624
+    },
+    {
+      "n": 81,
+      "signal_range": [
+        0.51904296875,
+        0.584228515625
+      ],
+      "mean_gain": -0.051933181598598575
+    },
+    {
+      "n": 81,
+      "signal_range": [
+        0.584228515625,
+        0.68212890625
+      ],
+      "mean_gain": -0.019866597873193247
+    },
+    {
+      "n": 81,
+      "signal_range": [
+        0.685302734375,
+        0.9999979734420776
+      ],
+      "mean_gain": 0.36258841140402687
+    }
+  ]
+}

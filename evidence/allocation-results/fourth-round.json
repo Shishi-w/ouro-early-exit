@@ -1,0 +1,17 @@
+{
+  "eligible": 406,
+  "promoted": 56,
+  "observed_mean_gain": 0.4770379815516727,
+  "stopped_mean_gain": -0.019832987068886202,
+  "random_expected_gain": 0.048700939637397786,
+  "random_interval": [
+    -0.08372473925337544,
+    0.2266827721888798
+  ],
+  "random_draws_at_least_observed": 0,
+  "draws": 10000,
+  "seed": 42,
+  "oracle_mean_gain": 0.889660199438887,
+  "positive_promoted": 36,
+  "positive_stopped": 168
+}

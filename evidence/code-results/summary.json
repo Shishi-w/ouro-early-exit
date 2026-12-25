@@ -1,0 +1,122 @@
+{
+  "dataset": "google-research-datasets/mbpp",
+  "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+  "splits": {
+    "validation": {
+      "raw_tasks": 90,
+      "skipped_duplicate_tasks": 0,
+      "short_tasks": 80,
+      "eligible_windows": 10,
+      "used": 10,
+      "tasks": 10
+    },
+    "test": {
+      "raw_tasks": 500,
+      "skipped_duplicate_tasks": 0,
+      "short_tasks": 454,
+      "eligible_windows": 52,
+      "used": 52,
+      "tasks": 46
+    }
+  },
+  "thresholds": {
+    "gate": 0.45,
+    "confidence": 0.954
+  },
+  "test_windows": 52,
+  "strategies": {
+    "fixed3": {
+      "mean_steps": 3.0,
+      "ppl": 1.2829154596795425,
+      "counts": [
+        0,
+        0,
+        52,
+        0
+      ]
+    },
+    "fixed4": {
+      "mean_steps": 4.0,
+      "ppl": 1.2475968637994417,
+      "counts": [
+        0,
+        0,
+        0,
+        52
+      ]
+    },
+    "transfer_gate": {
+      "mean_steps": 2.1346153846153846,
+      "ppl": 1.2679591384078344,
+      "counts": [
+        8,
+        30,
+        13,
+        1
+      ]
+    },
+    "transfer_conf": {
+      "mean_steps": 1.2115384615384615,
+      "ppl": 1.381063119535604,
+      "counts": [
+        44,
+        5,
+        3,
+        0
+      ]
+    },
+    "calibrated_gate": {
+      "mean_steps": 2.769230769230769,
+      "ppl": 1.2612652130035893,
+      "counts": [
+        0,
+        18,
+        28,
+        6
+      ]
+    },
+    "calibrated_conf": {
+      "mean_steps": 2.1923076923076925,
+      "ppl": 1.2490731105195712,
+      "counts": [
+        26,
+        6,
+        4,
+        16
+      ]
+    },
+    "quota_conf": {
+      "mean_steps": 2.769230769230769,
+      "ppl": 1.2644180452117055,
+      "counts": [
+        0,
+        18,
+        28,
+        6
+      ]
+    },
+    "oracle": {
+      "mean_steps": 2.769230769230769,
+      "ppl": 1.2307728390567318,
+      "counts": [
+        0,
+        18,
+        28,
+        6
+      ]
+    }
+  },
+  "same_quota_random_expected_nll_as_ppl": 1.2891582360840292,
+  "random_draws_as_good_as_gate": 693,
+  "draws": 10000,
+  "conditional_gate_minus_quota_conf_nll": -0.0024966185569960195,
+  "task_cluster_interval": [
+    -0.0067637941663064105,
+    0.0018680317782736873
+  ],
+  "reached_round3": 34,
+  "selected_round4": 6,
+  "continuation_gain_spearman": 0.45369804930702834,
+  "mean_fourth_gain_selected": 0.14437118420998254,
+  "mean_fourth_gain_stopped": 0.021180211428145412
+}

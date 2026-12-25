@@ -1,0 +1,21 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.7.1+cu126",
+  "transformers": "4.54.1",
+  "cuda": "12.6",
+  "model": "ByteDance/Ouro-1.4B",
+  "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+  "dtype": "float16",
+  "batch": 1,
+  "tokens": 128,
+  "steps": 4,
+  "use_cache": false,
+  "input": "synthetic token IDs",
+  "warmup": 3,
+  "samples": 100,
+  "median_ms": 196.21807649991752,
+  "p95_ms": 270.2757010001733,
+  "sum_forward_seconds": 20.40476186600108,
+  "peak_allocated_MiB": 2761.11865234375,
+  "peak_reserved_MiB": 2952.0
+}

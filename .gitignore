@@ -1,0 +1,15 @@
+/cache/
+__pycache__/
+*.pyc
+.venv/
+*.log
+*.safetensors
+/formal-results/
+/allocation-results/
+/code-results/
+/formal-analysis/
+/result-*.json
+/step1-predictions.csv
+/step1-summary.json
+/step2-checks.csv
+/step2-summary.json
