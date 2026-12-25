@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "formal-results"
 OUT = ROOT / "formal-analysis"
 POLICIES = ["fixed4", "fixed3", "postselect", "dynamic"]

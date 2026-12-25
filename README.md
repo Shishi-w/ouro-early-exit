@@ -1,5 +1,8 @@
 # Ouro 早退推理：把额外的一轮计算分给谁？
 
+[阅读完整实验报告](实验报告.md)
+
+
 大模型课程小组项目 · 进度截至 2026-12-26
 
 我们基于已有的 Ouro‑1.4B 权重与早退门，实现了单样本真实跳步推理。在每个循环结束时，用最后一个输入位置的门值决定整段输入是否继续。评测任务是用 128 个 token 预测第 129 个 token，质量指标为这些目标位置的困惑度（PPL），速度指标为 GPU 同步后的单次前向延迟。
@@ -36,15 +39,15 @@
 查看上表和图表无需 GPU。完整复现使用 Linux/WSL2、支持 CUDA 的 NVIDIA GPU、Python 3.10–3.13 和 bash。已验证的组合为 Python 3.10、PyTorch 2.7.1+cu126、Transformers 4.54.1。首次运行需要网络下载依赖、约 2.87 GB 权重和数据集。在本仓库根目录按顺序执行：
 
 ```bash
-bash run.sh          # 环境与设备验证
-bash step1.sh        # 准备 WikiText 小样，跑四轮基线
-bash step2.sh        # 检查实际循环次数和输出一致性
-bash formal.sh       # 阈值选择、独立测试与性能测量
-bash allocation.sh   # 记录各轮状态并比较计算分配
-bash code_domain.sh  # MBPP 独立代码域验证
+bash scripts/run.sh          # 环境与设备验证
+bash scripts/step1.sh        # 准备 WikiText 小样，跑四轮基线
+bash scripts/step2.sh        # 检查实际循环次数和输出一致性
+bash scripts/formal.sh       # 阈值选择、独立测试与性能测量
+bash scripts/allocation.sh   # 记录各轮状态并比较计算分配
+bash scripts/code_domain.sh  # MBPP 独立代码域验证
 ```
 
-生成的本地结果与已发布快照 evidence/ 分开保存。正式计时请插电并保持同一功耗模式，避免在同一 GPU 上并行跑多个实验。制图时，在有 NumPy 和 Matplotlib 的 Python 环境中运行 `python analyze_formal.py`，它会读取本次复现生成的 formal-results/。从头生成样本时会重建输入清单。
+生成的本地结果与已发布快照 evidence/ 分开保存。正式计时请插电并保持同一功耗模式，避免在同一 GPU 上并行跑多个实验。制图时，在有 NumPy 和 Matplotlib 的 Python 环境中运行 `python src/analyze_formal.py`，它会读取本次复现生成的 formal-results/。从头生成样本时会重建输入清单。
 
 模型与语料归原作者。版本固定在脚本中，数据取自各数据集的 validation/test 分割。MBPP 使用参考解答作为文本，不执行数据集代码。[Ouro‑1.4B](https://huggingface.co/ByteDance/Ouro-1.4B) · [WikiText](https://huggingface.co/datasets/Salesforce/wikitext) · [MBPP](https://huggingface.co/datasets/google-research-datasets/mbpp)
 

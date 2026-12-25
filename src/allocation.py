@@ -9,7 +9,7 @@ import numpy as np
 
 from step1 import MODEL, REV
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "formal-results"
 OUT = ROOT / "allocation-results"
 SEED = 42

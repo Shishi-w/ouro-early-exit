@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd "$(dirname "$0")"
+cd "$(dirname "$0")/.."
 mkdir -p code-results
 exec 9>formal-results/.gpu.lock
 flock -n 9 || { echo "已有 GPU 实验运行中"; exit 1; }
@@ -8,4 +8,4 @@ exec > >(tee -a code-results/run.log) 2>&1
 export HF_HOME="$PWD/cache/huggingface"
 export HF_HUB_DOWNLOAD_TIMEOUT=120
 runner="${XDG_DATA_HOME:-$HOME/.local/share}/ouro-course-gpu-v1/bin/python"
-"$runner" -u code_domain.py
+"$runner" -u src/code_domain.py

@@ -7,7 +7,7 @@ import numpy as np
 from allocation import exit_depth, confidence_quota, trace_samples
 from step1 import MODEL, REV
 
-OUT = Path(__file__).resolve().parent / "code-results"
+OUT = Path(__file__).resolve().parents[1] / "code-results"
 DATASET = "google-research-datasets/mbpp"
 VERSION = "4bb6404fdc6cacfda99d4ac4205087b89d32030c"
 SEED = 42
